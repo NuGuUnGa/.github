@@ -1,0 +1,7 @@
+{
+  "name": "NuGuUnGa Swift CI",
+  "description": "macOS에서 루트 Swift 패키지를 빌드하고 테스트합니다.",
+  "iconName": "octicon package",
+  "categories": ["Swift"],
+  "filePatterns": ["^Package\\.swift$"]
+}

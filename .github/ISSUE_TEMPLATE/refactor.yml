@@ -1,0 +1,21 @@
+name: Refactor · 코드 구조 개선
+description: 외부 동작을 유지하면서 코드 구조를 개선하는 작업을 기록합니다.
+title: "[Refactor] "
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 목적 및 상세 내용
+      description: 개선할 코드와 현재 구조의 문제, 변경 범위를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건 및 검증 방법
+      description: 완료 기준, 유지할 동작과 회귀 테스트 방법을 적어 주세요.
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료
+      description: 관련 코드, 테스트, 기술 결정이 있으면 연결해 주세요.
