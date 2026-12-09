@@ -1,4 +1,4 @@
-name: 기능 제안
+name: Feature · 기능 제안
 description: 새로 만들고 싶은 기능이나 실험을 적습니다.
 title: "[Feature] "
 body:
@@ -12,7 +12,17 @@ body:
   - type: textarea
     id: result
     attributes:
-      label: 기대하는 결과
+      label: 기대하는 결과 및 완료 조건
       description: 어떤 동작이 되면 이 작업이 끝난 건가요?
     validations:
       required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 검증 방법
+      description: 기능을 확인할 사용 시나리오나 테스트를 적어 주세요.
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료
+      description: 관련 Issue, 요구사항, 화면이 있으면 연결해 주세요.

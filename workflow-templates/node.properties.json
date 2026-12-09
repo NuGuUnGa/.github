@@ -1,0 +1,7 @@
+{
+  "name": "NuGuUnGa Node.js CI",
+  "description": "npm 잠금 파일을 사용하는 Node.js 또는 TypeScript 프로젝트를 빌드하고 테스트합니다.",
+  "iconName": "octicon terminal",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["^package-lock\\.json$"]
+}
